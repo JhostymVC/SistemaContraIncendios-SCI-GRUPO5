@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net472</TargetFramework>
+    <RootNamespace>SistemaContraIncendios.UI</RootNamespace>
+    <AssemblyName>SCI.UI</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\SCI.Core\SCI.Core.csproj" />
+  </ItemGroup>
+</Project>

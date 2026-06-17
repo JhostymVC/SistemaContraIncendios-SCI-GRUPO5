@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net472</TargetFramework>
+    <RootNamespace>SCI</RootNamespace>
+    <AssemblyName>SCI.App</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\SCI.UI\SCI.UI.csproj" />
+    <ProjectReference Include="..\SCI.Core\SCI.Core.csproj" />
+  </ItemGroup>
+</Project>
